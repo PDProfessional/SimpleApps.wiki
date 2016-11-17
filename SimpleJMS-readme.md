@@ -29,11 +29,11 @@ Resources > JMS > Queue, create jms/SimpleQ
 
 
 ##Expected log output
-[11/17/16 1:56:54:207 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doPost()>
-[11/17/16 1:56:54:239 PST] 000000fd SystemOut     O put message: Hello SimpleJMS
-[11/17/16 1:56:54:254 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doPost()<
-[11/17/16 1:56:58:004 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doGet()>
-[11/17/16 1:56:58:020 PST] 000000fd SystemOut     O get message: Hello SimpleJMS
-[11/17/16 1:56:58:020 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doGet()<
+    [11/17/16 1:56:54:207 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doPost()>
+    [11/17/16 1:56:54:239 PST] 000000fd SystemOut     O put message: Hello SimpleJMS
+    [11/17/16 1:56:54:254 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doPost()<
+    [11/17/16 1:56:58:004 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doGet()>
+    [11/17/16 1:56:58:020 PST] 000000fd SystemOut     O get message: Hello SimpleJMS
+    [11/17/16 1:56:58:020 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doGet()<
 
 
