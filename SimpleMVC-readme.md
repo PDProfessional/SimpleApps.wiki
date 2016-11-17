@@ -1,0 +1,17 @@
+##How to access
+http://*****:9080/SimpleMVCWeb
+
+
+##Preparation
+Nothing
+
+
+##How to invoke
+Click "Go"
+
+
+##Expected log output
+[11/17/16 1:52:03:597 PST] 0000007b SystemOut     O simple.mvc.SimpleServlet.doGet()>
+[11/17/16 1:52:03:597 PST] 0000007b SystemOut     O test
+[11/17/16 1:52:03:597 PST] 0000007b SystemOut     O simple.mvc.SimpleServlet.doGet()<
+
