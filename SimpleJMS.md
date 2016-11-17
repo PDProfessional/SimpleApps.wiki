@@ -14,7 +14,7 @@ http://*****:9080/SimpleJMSWeb
     <connectionManager id="myConMgr"/>
     <variable name="wmqJmsClient.rar.location" value="C:/tmp/MQRARv75/wmq/wmq.jmsra.rar"/>
     <jmsQueueConnectionFactory connectionManagerRef="myConMgr" jndiName="jms/SimpleQCF">
-    	<properties.wmqJms channel="SYSTEM.DEF.SVRCONN" hostName="ip-9-30-144-242.svl.ibm.com" queueManager="TESTQM"/>
+    	<properties.wmqJms channel="SYSTEM.DEF.SVRCONN" hostName="*****.svl.ibm.com" queueManager="TESTQM"/>
     </jmsQueueConnectionFactory>
     <jmsQueue jndiName="jms/SimpleQ">
     	<properties.wmqJms baseQueueManagerName="TESTQM" baseQueueName="LQ"/>
