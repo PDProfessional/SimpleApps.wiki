@@ -3,7 +3,8 @@ http://*****:9080/SimpleJMSWeb
 
 ##Preparation
 ###For tWAS configuration
-
+Resources > JMS > Queue connection factories, create jms/SimpleQCF
+Resources > JMS > Queue, create jms/SimpleQ
 
 ###For Liberty configuration
 
