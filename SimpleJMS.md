@@ -6,7 +6,7 @@ http://*****:9080/SimpleJMSWeb
 
 
 ###For Liberty configuration
---------------------
+
 <server description="new server">
 
     <!-- Enable features -->
@@ -34,5 +34,5 @@ http://*****:9080/SimpleJMSWeb
 
     <applicationMonitor updateTrigger="mbean"/>
 </server>
--------------------------
+
 
