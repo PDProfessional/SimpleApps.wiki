@@ -1,17 +1,11 @@
-#How to access?
+##How to access?
 http://*****:9080/SimpleJMSWeb
 
-# What is the expected result?
-[11/16/16 20:36:03:445 PST] 0000002b SystemOut                                                    O simple.jms.SimpleServlet.doPost()<
-[11/16/16 20:36:05:461 PST] 00000020 SystemOut                                                    O simple.jms.SimpleServlet.doGet()>
-[11/16/16 20:36:05:492 PST] 00000020 SystemOut                                                    O Hello SimpleJMS
-[11/16/16 20:36:05:492 PST] 00000020 SystemOut  
-
-#For tWAS configuration
+##Preparation
+###For tWAS configuration
 
 
-
-#For Liberty configuration
+###For Liberty configuration
 --------------------
 <server description="new server">
 
