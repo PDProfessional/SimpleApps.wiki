@@ -21,8 +21,8 @@ SimpleJAXRSService.java --- Service class
 
 web.xml -- add JAX-RS servlet and its servlet mapping. Then, register the application subclass as the servlet init parameter.
 
-<?xml version="1.0" encoding="UTF-8"?>
-<web-app xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" version="3.0">
+    <?xml version="1.0" encoding="UTF-8"?>
+    <web-app xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" version="3.0">
 	<display-name>SimpleJAXRSWeb</display-name>
 	<servlet>
 		<description>
@@ -41,7 +41,7 @@ web.xml -- add JAX-RS servlet and its servlet mapping. Then, register the applic
 		<servlet-name>JAX-RS Servlet</servlet-name>
 		<url-pattern>/jaxrs/*</url-pattern>
 	</servlet-mapping>
-</web-app>
+    </web-app>
 
 
 
