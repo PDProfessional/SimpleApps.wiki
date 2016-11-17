@@ -1,6 +1,6 @@
 ##How to access
 http://*****:9080/SimpleJMSWeb
-
+![clipboard02](https://cloud.githubusercontent.com/assets/22172472/20396812/d6cd495c-ad2a-11e6-9bb4-26ed1a3e2bf5.jpg)
 
 ##Preparation
 
@@ -36,4 +36,8 @@ Resources > JMS > Queue, create jms/SimpleQ
     [11/17/16 1:56:58:020 PST] 000000fd SystemOut     O get message: Hello SimpleJMS
     [11/17/16 1:56:58:020 PST] 000000fd SystemOut     O simple.jms.SimpleServlet.doGet()<
 
-
+##What needs to be implemented?
+SimpleServlet --- doGet retrieves a message from a queue. doPost putsa message to a queue.
+index.jsp --- submit a request to SimpleServlet
+web.xml --- resource-ref for QCF and Q
+ibm-web-bnd.xml --- specify resource-ref bindings
