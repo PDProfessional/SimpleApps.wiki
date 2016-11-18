@@ -9,7 +9,9 @@ Nothing
 
 
 ##Expected log output
+GET case
 [11/17/16 9:31:56:089 PST] 00000082 SystemOut     O simple.jaxrs.SimpleJAXRSService.sayHello()
+POST case
 [11/17/16 9:40:45:668 PST] 00000083 SystemOut     O simple.jaxrs.SimpleJAXRSService.sayHellowithName() :STSC
 
 
