@@ -1,7 +1,6 @@
 ##How to access
 http://*****:9080/SimpleJMSWeb
 
-![clipboard02](https://cloud.githubusercontent.com/assets/22172472/20396812/d6cd495c-ad2a-11e6-9bb4-26ed1a3e2bf5.jpg)
 
 ##Preparation
 
