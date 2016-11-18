@@ -17,16 +17,16 @@ WebSphere administrative console > Resources > JDBC> Data Sources, create a Data
 
         <feature>jndi-1.0</feature>
         <feature>jsp-2.3</feature>
-        <feature>wmqJmsClient-1.1</feature>
+        <feature>jdbc-4.0</feature>
 
-    <connectionManager id="myConMgr"/>
-    <variable name="wmqJmsClient.rar.location" value="C:/tmp/MQRARv75/wmq/wmq.jmsra.rar"/>
-    <jmsQueueConnectionFactory connectionManagerRef="myConMgr" jndiName="jms/SimpleQCF">
-    	<properties.wmqJms channel="SYSTEM.DEF.SVRCONN" hostName="*****" queueManager="TESTQM"/>
-    </jmsQueueConnectionFactory>
-    <jmsQueue jndiName="jms/SimpleQ">
-    	<properties.wmqJms baseQueueManagerName="TESTQM" baseQueueName="LQ"/>
-    </jmsQueue>
+    <dataSource jndiName="jdbc/SimpleDS">
+    	<jdbcDriver>
+    		<library>
+    			<file name="C:\tools\db2jcc4.jar"/>
+    		</library>
+    	</jdbcDriver>
+    	<properties.db2.jcc databaseName="SAMPLE" password="****" serverName="****" user="****"/>
+    </dataSource>
 
 
 ##Expected log output
@@ -48,10 +48,10 @@ WebSphere administrative console > Resources > JDBC> Data Sources, create a Data
 
 
 ##What needs to be implemented?
-SimpleServlet --- doGet retrieves a message from a queue. doPost putsa message to a queue.
+SimpleServlet --- select/insert/update/delete a record
 
 index.jsp --- submit a request to SimpleServlet
 
-web.xml --- resource-ref for QCF and Q
+web.xml --- resource-ref for a datarource (jdbc/SimpleDS)
 
-ibm-web-bnd.xml --- specify resource-ref bindings
+ibm-web-bnd.xml --- specify resource-ref binding (jdbc/SimpleDS -> jdbc/SimpleDS)
